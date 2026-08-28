@@ -21,6 +21,8 @@ VM Set Up Steps:
 
 > All labs that require Windows 10 Admin privileges will be done using the wks01 VM.
 
-Make sure windows defender/firewall is set up as intended.
+> Make sure windows defender/firewall is set up as intended.
+
+
 
 
