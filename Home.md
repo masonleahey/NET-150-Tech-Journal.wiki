@@ -1,4 +1,4 @@
-# Welcome to the SEC-250-Tech-Journal wiki!
+# Welcome to the NET-150-Tech-Journal wiki!
 Here I will keep track of my Labs and Notes from NET-150, Network Fundamentals. Some of the materials here will likely be copied from my notes, online sources, textbooks, or other Champlain resources.
 
 
