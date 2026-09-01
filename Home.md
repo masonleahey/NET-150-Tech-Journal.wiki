@@ -66,9 +66,9 @@ Metropolitan (MAN) > connects computers and local networks across a city, town, 
 
 Regional (RAN) > idek...
 
-Wide(WAN) > connection between data centers n stuff
+Wide (WAN) > connection between data centers n stuff
 
-Near-Field(NFC) > tap to pay and stuff
+Near-Field (NFC) > tap to pay and stuff
 
 
 ## Lab 2-1 Intro to Packet Tracer and Deploying/Pinging Devices
