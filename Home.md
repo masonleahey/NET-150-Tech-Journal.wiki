@@ -69,8 +69,10 @@ Near-Field(NFC) > tap to pay and stuff
 
 ## Lab 2-1 Intro to Packet Tracer and Deploying/Pinging Devices
 
-* Summary - This lab introduced us to packet tracer and showed us how to build and interact with a simple network using its tools.
-* Commands - We didn't use any specific commands this lab (besides ping) but we are starting to become familiar with packet tracer and its UI. We used the different categories of devices (Network Devices, End Devices, Connections) to build a network, then used packet tracer's built in PC interfaces to send a ping from one PC to another 
-* Important Instructions - Ensure packet tracer can get past your firewall!
+In this lab we were introduced to packet tracer and showed how to build and interact with a simple network using its tools.
+
+**Commands **- We didn't use any specific commands this lab (besides ping) but we are starting to become familiar with packet tracer and its UI. We used the different categories of devices (Network Devices, End Devices, Connections) to build a network, then used packet tracer's built in PC interfaces to send a ping from one PC to another 
+
+Important Instructions - Ensure packet tracer can get past your firewall!
 
 No real problems this time around! Informative lab though.
