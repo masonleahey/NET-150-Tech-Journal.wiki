@@ -25,15 +25,16 @@ VM Set Up Steps:
 
 
 
-## (NOTES) Assignment 2-1 Considering Home Networks
+## (TEMP NOTES) Assignment 2-1 Considering Home Networks
 
 
-Main Network System
-Local(LAN)  > The important one, wide definition (a computer network that interconnects computers within a limited area such as a residence, campus, or an office building)
+
+
+Local (LAN)  > The important one, wide definition (a computer network that interconnects computers within a limited area such as a residence, campus, or an office building)
 Common Technologies: Ethernet and Wifi
 These networks have an archetype called topology's (circle, star, mesh, bus)
 
-### Topologys:
+Topologys:
 
 Bus: (pros)very simple, strings one device to the next and used very little cable
      (cons) if one cable breaks the whole network is down...
@@ -56,13 +57,20 @@ Star-Mesh Hybrid: (pros) good balance of efficiency and redundancy, star is used
 in the modern enterprise network, we see this
 
 Other Networks:
+
 Metropolitan (MAN) > connects computers and local networks across a city, town, or large campus to share data quickly and reliably (google)
+
 Regional (RAN) > idek...
+
 Wide(WAN) > connection between data centers n stuff
+
 Near-Field(NFC) > tap to pay and stuff
+
 
 ## Lab 2-1 Intro to Packet Tracer and Deploying/Pinging Devices
 
 * Summary - This lab introduced us to packet tracer and showed us how to build and interact with a simple network using its tools.
 * Commands - We didn't use any specific commands this lab (besides ping) but we are starting to become familiar with packet tracer and its UI. We used the different categories of devices (Network Devices, End Devices, Connections) to build a network, then used packet tracer's built in PC interfaces to send a ping from one PC to another 
 * Important Instructions - Ensure packet tracer can get past your firewall!
+
+No real problems this time around! Informative lab though.
