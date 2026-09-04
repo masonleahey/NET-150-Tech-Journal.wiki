@@ -80,3 +80,72 @@ Near-Field (NFC) > tap to pay and stuff
 **Important Instructions**- Ensure packet tracer can get past your firewall!
 
 No real problems this time around! Informative lab though.
+
+
+## Lab 2-2 Observing LAN Activity
+
+**Summary**-In this lab we went deeper into Wireshark and used it to further our understanding networking paths and learn more about packets. We focused specifically on MAC addresses and their role in the networking system.
+
+**Commands** - We used Ping and ipconfig /all again in command prompt, and in Wireshark I used the filter system to find the packets from the pings. Overall getting more familiar with Wireshark.
+
+**Problems** - I had no real problems this lab, some of the questions took me a bit because it was a lot to take in but in the end it made sense.
+
+### Things to Consider 
+What is a MAC address and what are its components? -> A MAC address is the unique identifier which provides layer 2 routing, it acts as a physical address for the computer.
+
+How to get a MAC address. -> You can look at packets on Wireshark or another tool and it'll tell you the Request and Response MAC address.
+
+What is Wireshark and how to use it. -> Wireshark is a tool you can use to look deeper into packets sent through your network. There are a ton of uses I can imagine, but so far we've used it to find MAC addresses, IP addresses, and other info from our packets.
+ 
+How to find a protocol in Wireshark. -> When you're actively scanning on Wireshark, there's a column in the table of information dedicated to telling oyu the protocol of that specific packet.
+
+
+(temp lecture notes)
+
+Networked devices have an electronic hardware interface to the LAN called a network interface card (NIC)
+The NIC contains a unique address called the MAC address
+
+MAC addresses consist of 6 bytes, displayed by 12 hexadecimal digits (e.g. 33:c4:d8:90:e2:fb)
+string of 48 1's and 0's
+
+First 6 hexadecimal values are indicating the vendor of the network interface
+
+Last 6 hexadecimal values are unique numbers assigned by the manufacturer
+
+MAC addresses provide layer 2 addressing
+(Layer 2 has the MAC address of the source and the next hop, or destination)
+(Layer three would have the IP addreses of sender and receiver)
+(on the OSI model, Data Link)
+
+<img width="425" height="580" alt="image" src="https://github.com/user-attachments/assets/a77808ec-2581-4ce4-a546-1b8d12069e2c" />
+
+MAC addresses provide he physical address for the network interface card, but no information for it's network location, what LAN it's on, which building, city, etc. The IP address provides this.
+
+3 parts of computers network address:
+Network ID: First part of IP address, think a zip code
+Host ID: Second part of IP address, think a street address
+MAC address: Unique to every network adapter, also like a street address.
+
+An IP address is a 32 bit number, displayed as four 8 bit numbers with dots in between. It breaks 32 ones and zero's into 4 chunks of 8 bits and translates them to decimal.
+
+The Net ID and the Host ID can be different lengths, Net ID ranges from 8-30 bits, and the Host ID fills whatever's left.
+
+Subnet mask is /24 -> first 24 bitsa are network ID
+
+If a company owns 129.170.0.0/16, they can assign any IP address from 129.170.0.1 to 129.170.255.254
+
+Subnet masks also are written in dotted decimal
+
+/16 is also 255.255.0.0
+
+/24 is 255.255.255.0
+
+Essentially, all 1's for the Network ID
+
+The more bits assigned to the subnet mask, the less bits assigned to the Net ID
+
+
+
+
+
+
