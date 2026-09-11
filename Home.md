@@ -145,6 +145,24 @@ Essentially, all 1's for the Network ID
 The more bits assigned to the subnet mask, the less bits assigned to the Net ID
 
 
+## Lab 3-1 ARP Observation
+
+**Summary** - In this lab we analyzed ARP requests using Wireshark on Linux.
+
+**Commands** - (sudo ip -s -s neigh flush all) clears the ARP cache on Linux. Filtering by ARP on Wireshark to see those specific packets.
+
+**Problems** - The command (arp -d) didn't work for me. This lab definitely tested what I know about MAC addresses and helped me make some realizations which was cool. Overall, I feel much more comfortable in Wireshark and have an understanding of ARP now.
+
+
+## Lab 3-2 Exploring Broadcast Domains
+
+**Summary** - In this lab we used Wireshark to analyze packets from pings to determine my partner and I's MAC addresses.
+
+**Commands** - We used the Ping command and filtered Wireshark by ICMP. Things we've done before but it's good to drill in the basics.
+
+**Problems** - Thankfully I didn't run into any problems this lab.
+
+
 
 
 
