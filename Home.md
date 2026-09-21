@@ -163,7 +163,13 @@ The more bits assigned to the subnet mask, the less bits assigned to the Net ID
 **Problems** - Thankfully I didn't run into any problems this lab.
 
 
+## Lab 4-2 Intro to Subnetting
 
+**Summary** - In this lab we used packet tracer to create a subnetted network. 
+
+**Commands** - Used a few new features in packet tracer like IP Configuration in the PC GUI, sending PDU's, and I had to redo some of the wiring (i messed up).
+
+**Problems** - No problems other then me accidentally deleting something and having to rewire.
 
 
 
