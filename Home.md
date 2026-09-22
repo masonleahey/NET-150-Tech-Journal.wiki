@@ -173,3 +173,13 @@ The more bits assigned to the subnet mask, the less bits assigned to the Net ID
 
 
 
+(Lab 5-1 review notes)
+
+
+## Lab 5-1 Routing Lab
+
+**Summary** - In this lab we went deeper into packet tracer and built a simple routed network.
+
+**Commands** - Assigning IP's: Config -> Default Gateway | FastEthernet -> IPv4 | Router -> FastEthernet -> IPv4 for assigning default gateways. | We also installed ethernet modules using the Physical tab. For viewing the routers routing table, we used 'show ip route', and for viewing the computers, we used netstat -r
+
+**Problems** - Didn't have too many problems. I forgot to save the router settings to NVRAM originally, so I had to go back through. We also had to enable the ports we installed into the router which I forgot to do.
