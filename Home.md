@@ -70,6 +70,10 @@ Wide (WAN) > connection between data centers n stuff
 
 Near-Field (NFC) > tap to pay and stuff
 
+Quick recap: The OSI model has 7 layers: Physical (bits, hubs), Data Link (frames, MACs, switches), Network (packets, IP, routers), Transport (TCP/UDP), Session, Presentation, Application. The most common topology is star, where everything connects to a central switch; bus, ring, mesh, tree and hybrid are the others. A MAC address is 48 bits written as 12 hex digits. The first half (the OUI) identifies the manufacturer, and the broadcast address is FF:FF:FF:FF:FF:FF. MACs deliver frames within the local network and change at every hop, while IP addresses stay the same end to end. A hub (Layer 1) repeats traffic out every port. A switch (Layer 2) learns MAC addresses and forwards each frame only to the right port.
+
+ARP sits between Layers 2 and 3 and turns an IP address into a MAC address. The request is a broadcast asking "who has this IP?" and the reply is a unicast. For a destination on another network, the host ARPs for the default gateway (the router) instead. The frame then goes out with the final destination IP but the router's MAC. ARP requests can't cross routers because routers don't forward broadcasts, and each router interface is its own broadcast domain. Switches and hubs don't split broadcast domains unless you use VLANs.
+
 
 ## Lab 2-1 Intro to Packet Tracer and Deploying/Pinging Devices
 
