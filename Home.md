@@ -183,3 +183,18 @@ The more bits assigned to the subnet mask, the less bits assigned to the Net ID
 **Commands** - Assigning IP's: Config -> Default Gateway | FastEthernet -> IPv4 | Router -> FastEthernet -> IPv4 for assigning default gateways. | We also installed ethernet modules using the Physical tab. For viewing the routers routing table, we used 'show ip route', and for viewing the computers, we used netstat -r
 
 **Problems** - Didn't have too many problems. I forgot to save the router settings to NVRAM originally, so I had to go back through. We also had to enable the ports we installed into the router which I forgot to do.
+
+## 6-1 More on Subnetting
+
+
+**Some useful tables:**
+<img width="1200" height="721" alt="image" src="https://github.com/user-attachments/assets/de66a03e-654c-4372-87c6-31b0579cad93" />
+
+<img width="940" height="297" alt="image" src="https://github.com/user-attachments/assets/77d3af38-56a8-4973-8b7f-d39742217fba" />
+
+
+NAT (Network Address Translation) is used to "map" private to public IP's in an efficient manner.
+
+
+
+
