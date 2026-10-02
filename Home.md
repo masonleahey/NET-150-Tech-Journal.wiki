@@ -186,6 +186,8 @@ The more bits assigned to the subnet mask, the less bits assigned to the Net ID
 
 ## 6-1 More on Subnetting
 
+(notes)
+
 
 **Some useful tables:**
 <img width="1200" height="721" alt="image" src="https://github.com/user-attachments/assets/de66a03e-654c-4372-87c6-31b0579cad93" />
@@ -194,6 +196,15 @@ The more bits assigned to the subnet mask, the less bits assigned to the Net ID
 
 
 NAT (Network Address Translation) is used to "map" private to public IP's in an efficient manner.
+
+
+## Lab 6.1 VLSM
+
+**Summary**- In this lab we configured a network on packet tracer and assigned Subnets, Default Gateways, and IP's to multiple computers on multiple networks.
+
+**Commands**- The VLSM table was VERY helpful during this lab, I had to check the corresponding subnets a lot and it make my life easier. Its also important to note that the first usable host address is not x.x.x.01, its x.x.x.02.
+
+**Problems**- Thankfully I had no problems in this lab, it all went smoothly and I feel more confident in my subnetting abilities.
 
 
 
