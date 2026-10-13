@@ -229,7 +229,7 @@ dynamic: DHCP, automatic IP assignment
 
 **Summary-** In this lab we created a static network and configured routers for a few subnets, we then confirmed they work by sending pings. 
 
-**Commands-** (example) R1(config)#ip route 192.168.30.0 255.255.255.0 10.10.20.2  ip, subnet, default gateway. show ip route was also used to show the table which had been created through the network connections.
+**Commands-** (example) R1(config)#ip route 192.168.30.0 255.255.255.0 10.10.20.2  network ID, subnet, next hop. show ip route was also used to show the table which had been created through the network connections.
 
 **Problems-** configuring router 3 took some thinking and understanding the show ip route response took some time. 
 
