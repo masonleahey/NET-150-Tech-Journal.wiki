@@ -207,5 +207,30 @@ NAT (Network Address Translation) is used to "map" private to public IP's in an 
 **Problems**- Thankfully I had no problems in this lab, it all went smoothly and I feel more confident in my subnetting abilities.
 
 
+## Week 7 Notes:
+
+network ids range form 8-30 bits
+
+routers make decisions based on IP network address info
+
+router tables must have: network address, subnet mask, next hop, interface
+
+router can also add "default route" sends by default in destination network isn't in the table, commonly used to send all internet traffic to your ISP
+
+**Routing tables can be built in different ways:**
+
+direct connection: automatically added to table
+
+static: what i did for VMs manual IP configuration very inefficient but good for small networks
+
+dynamic: DHCP, automatic IP assignment
+
+## Lab 8-1 Packet Tracer: Static Routing
+
+**Summary-** In this lab we created a static network and configured routers for a few subnets, we then confirmed they work by sending pings. 
+
+**Commands-** (example) R1(config)#ip route 192.168.30.0 255.255.255.0 10.10.20.2  ip, subnet, default gateway. show ip route was also used to show the table which had been created through the network connections.
+
+**Problems-** configuring router 3 took some thinking and understanding the show ip route response took some time. 
 
 
