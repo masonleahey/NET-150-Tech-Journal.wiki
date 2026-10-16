@@ -240,18 +240,37 @@ configure terminal
 ip route <dest network> <subnet mask> <next-hop IP>
 
 Dest network = the remote LAN/subnet
+
 Next hop = IP of the neighbor router's interface on the shared link
+
 Every router needs a route to every network it isn't directly connected to
+
 
 Example: 
 
 R1: ip route 192.168.30.0 255.255.255.0 10.10.20.2
+
     ip route 192.168.10.0 255.255.255.0 10.10.10.2
+
 R2: ip route 192.168.10.0 255.255.255.0 10.10.20.1
+
     ip route 10.10.10.0   255.255.255.0 10.10.20.1
+
     ip route 192.168.20.0 255.255.255.0 10.10.20.1
+
 R3: ip route 192.168.20.0 255.255.255.0 10.10.10.1
+
     ip route 192.168.30.0 255.255.255.0 10.10.10.1
+
     ip route 10.10.20.0   255.255.255.0 10.10.10.1
+
+
+** Lab 8-2 Packet Tracer Static Routing Part II
+
+**Summary** - in this lab we configured a network with 2 subnets on different routers, setting up IP addresses for end devices and the routing tables for both routers
+
+**Commands** - ip route command, enable, configure terminal.
+
+**Problems** - i had a typo in my original configuration commands because im stupid and it took me like 15 minutes to figure out what was happening but nothing else besides human error. I also forgot default gateways!!!!!!!! im so smart!!!!!!!
 
 
