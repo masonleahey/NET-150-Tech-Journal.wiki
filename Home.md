@@ -233,4 +233,25 @@ dynamic: DHCP, automatic IP assignment
 
 **Problems-** configuring router 3 took some thinking and understanding the show ip route response took some time. 
 
+**Static IP Setup**
+
+enable
+configure terminal
+ip route <dest network> <subnet mask> <next-hop IP>
+
+Dest network = the remote LAN/subnet
+Next hop = IP of the neighbor router's interface on the shared link
+Every router needs a route to every network it isn't directly connected to
+
+Example: 
+
+R1: ip route 192.168.30.0 255.255.255.0 10.10.20.2
+    ip route 192.168.10.0 255.255.255.0 10.10.10.2
+R2: ip route 192.168.10.0 255.255.255.0 10.10.20.1
+    ip route 10.10.10.0   255.255.255.0 10.10.20.1
+    ip route 192.168.20.0 255.255.255.0 10.10.20.1
+R3: ip route 192.168.20.0 255.255.255.0 10.10.10.1
+    ip route 192.168.30.0 255.255.255.0 10.10.10.1
+    ip route 10.10.20.0   255.255.255.0 10.10.10.1
+
 
