@@ -275,3 +275,42 @@ R3: ip route 192.168.20.0 255.255.255.0 10.10.10.1
 
 **Edge Router Static Routing** - edge routers are the last routers in a LAN before it has to connect to other LANs. Routers learn directly connected routes automatically, so you only need to configure ones for remote networks.
 
+** Dynamic Routing Lecture Notes
+
+routing tables will have, network address subnet mask, next hop, interface
+
+switch tables just have mac addresses and port info (typically)
+
+static routing is manual and takes time
+
+dynamic routing is automatic and more efficient, routers 'talk to each other', and if something happens it automatically re routes
+
+RIP is a routing protocol, routers send which networks they have on the LAN
+
+IGP - used to refer to the process running on routers inside an organizations network
+
+Interior Gateway Protocol, used within an organization, carries info about internal infrastructure prefixes. Ex: RIPv2 OSPF ISIS
+
+EGP - used to refer to the process running between routers bordering directly connected ISP networks
+
+Exterior Gateway Protocol, used to convey routing info between organizations, decoupled from the IGP. Ex: BGP (border gateway protocol)
+
+Why use EGP? Scalable for large networks, small scope of failure. Definitive administrative boundary, good for enforcing policy, merging separate organizations, and connecting multiple IGP's
+
+Dynamic IGP Types: Distance vector like RIP v2. Routers send our broadcasts with their routing table, other routers listen and update their table accordingly. Tables get sent every 30-60 seconds
+
+Routing preference is based solely on Hops. It is very easy to configure... **but** is noisy, slow to converge, and does not scale to large or complex networks
+
+Link State IGP's are the alternative on distance vector protocols like RIP. It's the more popular method for IGP, routers figure out who their neighbors are, and then just sends hellos (keep alives) and link state updates with changes. It uses more advanced routing metrics, like bandwidth. Open Shortest Path First(OSPF) is the most common IGP, we'll go more into that.
+
+** Lab 9-1 Packet Tracer - RIP Lab
+
+**Summary** - In this lab we used the same packet tracer file as last time but instead of manually configuring a static network we set up RIP v2 and learned what that process is like.
+
+**Commands** - We used a few new commands, like: router rip, version 2, network 192.168.30.0, network 10.10.20.0
+
+**Problems** - no problems!!! im flawless!! perfection!!!! jk actually i was confused when looking at the 
+
+
+
+
