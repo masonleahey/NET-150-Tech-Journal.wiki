@@ -309,7 +309,7 @@ Link State IGP's are the alternative on distance vector protocols like RIP. It's
 
 **Commands** - We used a few new commands, like: router rip, version 2, network 192.168.30.0, network 10.10.20.0
 
-**Problems** - no problems!!! im flawless!! perfection!!!! jk actually i was confused when looking at the 
+**Problems** - no problems!!! im flawless!! perfection!!!! jk actually i was confused when looking at the RIP route packet but that's it
 
 
 
