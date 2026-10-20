@@ -275,7 +275,7 @@ R3: ip route 192.168.20.0 255.255.255.0 10.10.10.1
 
 **Edge Router Static Routing** - edge routers are the last routers in a LAN before it has to connect to other LANs. Routers learn directly connected routes automatically, so you only need to configure ones for remote networks.
 
-** Dynamic Routing Lecture Notes
+# Dynamic Routing Lecture Notes
 
 routing tables will have, network address subnet mask, next hop, interface
 
