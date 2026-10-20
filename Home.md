@@ -303,7 +303,7 @@ Routing preference is based solely on Hops. It is very easy to configure... **bu
 
 Link State IGP's are the alternative on distance vector protocols like RIP. It's the more popular method for IGP, routers figure out who their neighbors are, and then just sends hellos (keep alives) and link state updates with changes. It uses more advanced routing metrics, like bandwidth. Open Shortest Path First(OSPF) is the most common IGP, we'll go more into that.
 
-** Lab 9-1 Packet Tracer - RIP Lab
+## Lab 9-1 Packet Tracer - RIP Lab
 
 **Summary** - In this lab we used the same packet tracer file as last time but instead of manually configuring a static network we set up RIP v2 and learned what that process is like.
 
