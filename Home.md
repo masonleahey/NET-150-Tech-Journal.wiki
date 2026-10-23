@@ -312,5 +312,16 @@ Link State IGP's are the alternative on distance vector protocols like RIP. It's
 **Problems** - no problems!!! im flawless!! perfection!!!! jk actually i was confused when looking at the RIP route packet but that's it
 
 
+## Lab 9-2 OSPF Lab
+
+**Summary** - In this lab we configured the same network in packet tracer, but this time we used OSPF. We then viewed information regarding the automatic routing, like the neighbor and routing table. We used show ip ospf 1 to view more specific information like the ID, amount of interfaces, number of areas, amount of LSA's
+
+**Commands** - router ospf 1 - set the router to OSPF.  network 192.168.30.0 0.0.0.255 area 0 - defining the networks and area.  show ip ospf neighbor - show the closest network for a given router. show ip route ospf - view all the connections made by OSPF, basically all the other networks.  show ip ospf 1 - shows information regarding the OSPF process
+
+**Problems** - i forgot to save router 3 to NVRAM and i had to re configure it, no real problems though.
+
+How to configure OSPFv2 (packet tracer): enable it through the router config terminal, set the network (network, wildcard mask, area) for each connected network. Do it for every router, then check the ospf neighbor and routing table to ensure the correct connections have been made.
+
+
 
 
