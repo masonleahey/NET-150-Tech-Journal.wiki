@@ -343,7 +343,7 @@ How do you set which types of packets you want to see in Simulation Mode?: you c
 
 ## Lab 10-2: ARP Packet Tracer Lab
 
-**Summary** - in this lab we created a simple LAN using a switch and 4 PCs, then configured their IPs and ensured connections
+**Summary** - in this lab we created a small network using a switch and 4 PCs, then configured their IPs and ensured connections. we then looked at the switches MAC table.
 
 **Commands** -  arp -a   and   show mac-address-table
 
