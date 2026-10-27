@@ -322,6 +322,22 @@ Link State IGP's are the alternative on distance vector protocols like RIP. It's
 
 How to configure OSPFv2 (packet tracer): enable it through the router config terminal, set the network (network, wildcard mask, area) for each connected network. Do it for every router, then check the ospf neighbor and routing table to ensure the correct connections have been made.
 
+## Lab 10-1 - Simple Routing Lab
+
+**Summary** - In this lab we configured a multi layer switch with IPs and default gateways for a network of 3 computers.
+
+**Commands** - no commands were used thankfully
+
+**Problems** - no real problems 
+
+
+How do you set the IP and subnet mask on different interfaces of a multilayer switch?: Same as a typical router, each device needs its default gateway and subnet mask set.
+
+
+How do you enter simulation mode in Packet Tracer?: you click simulation(?)
+
+
+How do you set which types of packets you want to see in Simulation Mode?: you click on show all/none to clear, then click edit filters and pick what you wanna see.
 
 
 
