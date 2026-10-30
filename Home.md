@@ -373,3 +373,39 @@ click save nvram
 idk man...
 
 
+## Lab 10-4 - DHCP and Sniffing HTTP Traffic
+
+**Summary** - In this lab we created a network with 2 subnets, one with a server and one with two PCs. We configured the two PCs using DHCP, and used them to access the servers web address and ping the server with the goal of sniffing the packets and analyzing them.
+
+**Commands** - Few new commands this lab.  
+
+How to exclude IPs: ip dhcp excluded-address [ip address]
+
+How to exclude a range of IPs: ip dhcp excluded-address [ip address start] [ip address end]
+
+How to define the pool: ip dhcp pool [pool name]
+
+How to define a network within the pool: network [network address] [subnet mask]
+
+How to assign default gateway: default-router [ip address]
+
+How to view the pool: show ip dhcp pool (from admin mode)
+
+**Problems** - no real problems this lab, some of the instructions were messed up which stumped me for a bit but didn't cause any problems in the end.
+
+
+**Document how to configure a DHCP pool on a Cisco router**
+
+Go into config mode in the CLI tab, exclude any IPs you need to (default gateway), define the DHCP network using ip dhcp pool [pool name], assign a network to that pool using network [network address] [subnet mask], then assign a default gateway using default-router [ip address].
+
+**Document how to set up a sniffer (or two) on a network in Packet Tracer**
+
+Link them in between the switch in the router, if you have two, link between them using the copper cross-over cable and straight through to the router and switch. Once placed, ensure you have the ports assigned correctly(if you're using eth1 on the sniffer), sniff port 1. If you only want to view specific packets, change the filter.
+
+**What are legitimate reasons a company may set up a sniffer on their organization? Provide at least 2.**
+
+They seem very useful for troubleshooting any network problems, they can provide a lot of information you wouldn't normally have.
+
+Another reason that would make sense to me would be for security. Again, there's a lot of extra information about where the network traffic is coming from so it's good for detecting abnormalities.
+
+
