@@ -265,7 +265,7 @@ R3: ip route 192.168.20.0 255.255.255.0 10.10.10.1
     ip route 10.10.20.0   255.255.255.0 10.10.10.1
 
 
-** Lab 8-2 Packet Tracer Static Routing Part II
+## Lab 8-2 Packet Tracer Static Routing Part II 
 
 **Summary** - in this lab we configured a network with 2 subnets on different routers, setting up IP addresses for end devices and the routing tables for both routers
 
