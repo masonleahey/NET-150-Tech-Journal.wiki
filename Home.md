@@ -350,3 +350,26 @@ How do you set which types of packets you want to see in Simulation Mode?: you c
 **Problems** -  no problems with this lab thankfully
 
 
+
+## Lab 10-3: Simple 2 Network Packet Tracer Lab
+
+**Summary** - In this lab we configured a simple network with 2 subnets containing a laptop and a server. From the laptop, we accessed the servers web address and analyzed the HTML packets.
+
+**Commands** - no commands were used in this lab
+
+**Problems** - thankfully i had no problems with this lab
+
+
+**Document the use of "Simulation Mode"**
+
+click on the simulation button in the bottom right, click play or forward to make time pass
+
+**Document how to save configurations on routers**
+
+click save nvram
+
+**Enter useful Packet Tracer Tips/Tricks you pick up**
+
+idk man...
+
+
