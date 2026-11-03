@@ -444,5 +444,26 @@ Example: the blue PCs are on access ports in VLAN 10 and the red PCs are on acce
 who can ping who?: devices on the same VLAN can ping each other, even across a trunk. Devices on different VLANs can’t without a router.
 
 
+## Lab 11-1: VLANs in Packet Tracer
+
+**Summary** - In this lab we set up a VLAN in packet tracer. It was pretty simple, but good to reinforce good habits as its easy to make mistakes.
+
+**Commands** - No commands were used in this lab, but we did use the VLAN database to add our VLANs and configure the ports so it all links up.
+
+**Problems** - The only problem I had in this lab was when I was linking the switches. I accidentally used the fast ethernet and not the gig ethernet so my computers weren't able to connect, quickly realized my mistake.
+
+
+**Entry for creating VLANs on a switch**
+
+Click on the switch, go to Config, click VLAN Database, enter your VLAN number and name, click add.
+
+**Entry for configuring an interface as an Access port**
+
+Click on the interface you want to configure, under 'duplex' you can select the VLANs its connected to and select trunk.
+
+**Entry for configuring an interface as a Trunk port**
+
+Click on the interface you want to configure, under 'duplex' you can select the VLANs its connected to and select access.
+
 
 
