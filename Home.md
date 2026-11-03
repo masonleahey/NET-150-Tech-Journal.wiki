@@ -408,4 +408,41 @@ They seem very useful for troubleshooting any network problems, they can provide
 
 Another reason that would make sense to me would be for security. Again, there's a lot of extra information about where the network traffic is coming from so it's good for detecting abnormalities.
 
+## VLAN Homework/Notes
+
+VLAN: a group of devices that talk as if they were on the same wire, even though they’re on different LAN segments. It’s based on logical connections instead of physical ones, so it’s very flexible.
+
+**Broadcast domains**
+
+Each VLAN is its own broadcast domain at Layer 2.
+A broadcast domain is every device that receives a broadcast frame sent from inside it.
+Routers bound broadcast domains because they don’t forward broadcasts.
+Broadcast, multicast, and unknown traffic from VLAN A only reaches other VLAN A members, never VLAN B.
+One switch can run multiple VLANs that behave like physically separate LANs.
+
+**VLANs across switches**
+
+A VLAN can span multiple switches.
+Frames between switches get a VLAN tag (a header holding the VLAN ID), so the receiving switch knows which VLAN they belong to.
+Tagging is defined by the IEEE 802.1Q standard (Cisco also has its own proprietary version, ISL).
+The link between the switches is a trunk link.
+Keep VLANs small: a few hundred devices max per broadcast domain.
+
+**VLANs and Layer 3**
+
+Traffic can’t go directly from one VLAN to another, even on the same switch.
+Moving traffic between VLANs needs a router or a Layer 3 switch (inter-VLAN routing).
+Each VLAN usually gets its own IP subnet (Engineering, Marketing, and Accounting each get a different one).
+
+**Switch port types**
+
+Access port: connects end devices and is assigned to one VLAN only.
+Trunk port: connects switches, carries multiple VLANs, and tags frames with the VLAN ID.
+VLAN ID numbers have to match on every switch.
+Example: the blue PCs are on access ports in VLAN 10 and the red PCs are on access ports in VLAN 20, while the link between the switches is a trunk carrying both 10 and 20.
+
+who can ping who?: devices on the same VLAN can ping each other, even across a trunk. Devices on different VLANs can’t without a router.
+
+
+
 
