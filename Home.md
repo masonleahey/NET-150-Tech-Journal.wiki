@@ -466,4 +466,86 @@ Click on the interface you want to configure, under 'duplex' you can select the 
 Click on the interface you want to configure, under 'duplex' you can select the VLANs its connected to and select access.
 
 
+## Intro to Wireless Networking Notes
+
+A typical computer network uses twisted pair and fiber optic cable to interconnect the LANs.  Another media competing for use in higher data-rate LANs is wireless, based on the IEEE 802.11 wireless standard.
+
+A lot of benefits: more mobility and collaboration, easier to expand networks, installation speed and simplicity, easy to scale, and very cost effective
+
+**What is IEEE 802.11 Standard?** 
+
+The Institute of Electrical and Electronics Engineers, two main standards:
+
+Physical (PHY) layer: How the 1’s and 0’s move through the air
+
+Medium Access Control (MAC) Layer: Layer 2 addressing and Collision Avoidance
+
+For the physical layer technologies, there is four main technologies in use:
+
+DSSS – Direct Sequence Spread Spectrum: 802.11 b
+
+FHSS – Frequency Hopping Spread Spectrum (Not widely Used)
+
+OFDM – Orthogonal Frequency Division Multiplexing: 802.11a/g/n
+
+Infrared (special cases)
+
+There are a few 'wireless standards', acronyms used for different 'flavors' of wifi networks, mostly interested in, how far can the wireless signal reach, how much data can the signal send, is it backwards compatible with other standard
+
+Here's a few diagrams with info on the standards:
+
+<img width="1450" height="530" alt="image" src="https://github.com/user-attachments/assets/344149b0-9475-4d87-94fc-34cb84a372e8" />
+
+<img width="1450" height="500" alt="image" src="https://github.com/user-attachments/assets/cbec3abf-22c0-45d9-b9a9-9665d2539d26" />
+
+Everything's compatible, standards are kind of like variants of cars. Fast cars can go fast but not for very long (limited range) Slower cars are more efficient can go longer, etc
+
+There's a wifi naming standard:
+
+<img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/2e75c00c-5030-4a5b-aa30-a080d0c89a10" />
+
+Wireless management protocols, Authentication, Association, Data Delivery, Privacy
+
+Access points are common hardware used for wireless networks (transmitter/receiver, or tranceiver), they interconnect data from the wireless LAN to the whole network
+
+**Service Set Identifier (SSID)**
+
+The SSID is basically the name of the network (ex: student, FacStaff, ChampStudent), its used to identify what wireless data is allowed to connect to the network. Access points use SSID to determine if the client is going to become a member of the wireless network. Term used when connected is usually an 'association'.
+
+SSIDs are like VLANs for wireless LANs, determining what traffic gets sent and who it gets sent to
+
+Wifi 'Channels' are important when networks get crowded and bandwidth is used up, they help find a clear path. Wifi interference can occur when multiple objects connected to the network are in close proximity.
+
+The main channels are 2.4 and 5 Ghz
+
+There are 11 channels each 20 MHz wide, but only 1, 6, and 11 are really usable.
+
+Channel Placement can be determined using special software, there is an right and wrong for the most part you want minimal interference between channels.
+
+Wifi Security:
+
+Wifi Protected Access (WPA2) provides authentication and encryption
+
+It authenticates either through a Pre Shared Key (PSK, wifi password), or through enterprise verification like the Champlain login.
+
+AP Control Methods:
+
+Direct Control: Standalone AP's that are configured independently, "Fat AP" good for small business or home.
+
+Controller Based: AP's get their configuration from a central controller, a piece of hardware in the network of a VM in the data center. Good for larger scale networks.
+
+Methods to Manage the AP's:
+
+Cluster: Newer method, AP’s connect to each other over the network - form P2P/Mesh, make configurations on 1 AP and distributed to others, no controller, great for installations with a few AP’s and relatively simple config
+
+Controller Less: AP's get their configuration from a cloud based service, managed through an admin portal which can be remote, software is used like Cisco Meraki and Aruba Central
+
+
+
+
+
+
+
+
+
 
