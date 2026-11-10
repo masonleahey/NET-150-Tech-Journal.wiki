@@ -541,6 +541,19 @@ Cluster: Newer method, AP’s connect to each other over the network - form P2P/
 Controller Less: AP's get their configuration from a cloud based service, managed through an admin portal which can be remote, software is used like Cisco Meraki and Aruba Central
 
 
+## LAB 12-1 - Building a WLAN in Packet Tracer
+
+**Summary** - In this lab, we configured an access point for a wireless network and set up multiple devices to wirelessly connect to a web server. We used the internet config GUI in the router to set up the DHCP and other things which needed configuration.
+
+**Commands** - Didn't use any commands this lab, but this table was very helpful:
+<img width="1880" height="250" alt="image" src="https://github.com/user-attachments/assets/45be6a90-11dd-4b2a-a646-8372fe45e180" />
+
+Important to note the internet IP is different then the LAN IP, they cannot overlap.
+
+
+**Problems** - When I connected the web server to the router I used the wrong ports which was confusing for a moment, but other then that I had no problems this lab.
+
+
 
 
 
