@@ -554,6 +554,58 @@ Important to note the internet IP is different then the LAN IP, they cannot over
 **Problems** - When I connected the web server to the router I used the wrong ports which was confusing for a moment, but other then that I had no problems this lab.
 
 
+## Network Defense Notes
+
+Steps of a cyber attack are: Reconnaissance (finding the targets), probing (finding the vulnerability) and exploit (take advantage of the  vulnerability), these aren't necessarily in this exact order, reconnaissance and probing can be swapped
+
+You can learn a lot about a 'target' from just looking at their registered domains, admin contacts including phone numbers, emails, their name, and more
+
+IP addressed have been separated in 5 main regions (AFRINIC APNIC ARIN LACNIC RIPE), each one has its own whois lookup service, which provides more specific information
+
+NAT, using private IPs internally and translating to public IPs to communicate with internet, private IPs are 10.0.0.0, 192.168.0.0, 172.16.0.0
+
+Firewalls are a versatile tool to sort/block network traffic, rules can be IP dependent (layer 3) or Port dependent (layer 4)
+
+In recent times, layer 7 firewalls have been used. they can inspect the entire packet and set rules specific to layer 3 and 4, and also can block specific URLs.
+
+IDS and IPS: Intrusion Detection Systems monitor network traffic for patterns that look like cyber attacks and alert to notify network and system admins, Intrusion Prevention Systems are the same as IDS but can block/drop traffic identified as an attack.
+
+Different Types of Detection: Signature Based IPS inspect packets and look for known bad activity (known exploits or vulnerabilities etc.). Anomaly Based IPS inspects 'traffic flows', and blocks abnormalities like email spams, network scans, port scans, or Denial of Service (DoS) attacks.
+
+**Troubleshooting**
+
+There are 6 steps to troubleshooting:
+
+1. Gathering Information - look around, search for other people having same problems
+
+2. Analyzing Information - determine the implications of what you see, what other people have said, etc.
+
+3. Eliminating Possible Causes - 
+
+4. Formulating a Hypothesis
+
+5. Testing the Hypothesis
+
+6. Solve/Pray
+
+
+There are also 6 unique approaches:
+
+1. The Top-Down Approach - find the highest layer of OSI that isn't working
+
+2. The Bottom-Up Approach - find the lowest layer of OSI that isn't working
+
+3. Divide and Conquer Approach - trying to isolate where the problem is then using another approach (trying to ping the router as client/server to determine which side the error sits on)
+
+4. Follow the Path Approach - a variation of divide and conquer, start on one side and test each hop on the way to the other
+
+5. Spot the Difference Approach - compare configurations, software versions, hardware or device properties, etc.
+
+6. Move the Problem Approach - physically swap components and observe, does the problem still exist? does it follow the hardware?
+
+Takeaway: not one approach will work in every situation, you need to think quickly and stay organized.
+
+
 
 
 
