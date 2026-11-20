@@ -607,6 +607,15 @@ Takeaway: not one approach will work in every situation, you need to think quick
 
 
 
+## Lab 13-1 Network Troubleshooting
+
+**Summary** - In this lab we were given 5 packet tracer files with a variety of problems and had to troubleshoot them and record what we were doing.
+
+**Commands** - I used show ip route for #3, aswell as ip config to create the route. Most of this was in the GUI.
+
+**Problems** - There was a lot of time where I was misdirected, but not getting stuck and trying new things to try and specify the problem made it easier to just keep moving. 
+
+
 
 
 
